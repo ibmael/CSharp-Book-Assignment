@@ -42,6 +42,12 @@ namespace TASK1ROUTE
             }
             Console.WriteLine();
             #endregion
+            #region Task 5
+            int pags = 300;
+            double doublePages = pags;
+            Console.WriteLine($"Task 5: {doublePages}");
+            Console.WriteLine();
+            #endregion
         }
     }
 }
