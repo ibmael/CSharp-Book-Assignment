@@ -80,6 +80,22 @@ namespace TASK1ROUTE
             Console.WriteLine($"Task 9 - Type: {pagesString.GetType()}");
             Console.WriteLine();
             #endregion
+            #region Task 10
+            int copies = 100;
+            object boxedCopies = copies;
+            int unboxedCopies = (int)boxedCopies;
+            Console.WriteLine($"Task 10 - Original: {copies}");
+            Console.WriteLine($"Task 10 - Boxed: {boxedCopies}");
+            Console.WriteLine($"Task 10 - Unboxed: {unboxedCopies}");
+            Console.WriteLine();
+            #endregion
+            #region Task 11
+            int? year11 = null;
+            Console.WriteLine($"Task 11 - HasValue: {year11.HasValue}");
+            year11 = 2023;
+            Console.WriteLine($"Task 11 - Value: {year11.Value}");
+            Console.WriteLine();
+            #endregion
         }
     }
 }
