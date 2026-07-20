@@ -48,6 +48,12 @@ namespace TASK1ROUTE
             Console.WriteLine($"Task 5: {doublePages}");
             Console.WriteLine();
             #endregion
+            #region Task 6
+            double price = 49.99;
+            int PPrice = (int)price;
+            Console.WriteLine($"Task 6: {PPrice}");
+            Console.WriteLine();
+            #endregion
         }
     }
 }
