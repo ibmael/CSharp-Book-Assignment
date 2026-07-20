@@ -30,7 +30,7 @@ namespace TASK1ROUTE
             {
                 int a = 10;
                 int b = 0;
-                int result = a / b;
+                int rresult = a / b;
             }
             catch (DivideByZeroException)
             {
@@ -52,6 +52,25 @@ namespace TASK1ROUTE
             double price = 49.99;
             int PPrice = (int)price;
             Console.WriteLine($"Task 6: {PPrice}");
+            Console.WriteLine();
+            #endregion
+            #region Task 7
+            string pagesTxt = "464";
+            int convertedPages = Convert.ToInt32(pagesTxt);
+            Console.WriteLine($"Task 7: {convertedPages}");
+            Console.WriteLine();
+            #endregion
+            #region Task 8
+            string yearText = "2023";
+            int year = int.Parse(yearText);
+            Console.WriteLine($"Task 8 - Parse: {year}");
+
+            string badText = "abc";
+            bool isValid = int.TryParse(badText, out int result);
+            if (!isValid)
+            {
+                Console.WriteLine("Task 8 - TryParse: Invalid number");
+            }
             Console.WriteLine();
             #endregion
         }
