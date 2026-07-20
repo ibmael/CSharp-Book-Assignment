@@ -20,6 +20,11 @@ namespace TASK1ROUTE
             Console.WriteLine($"Task 2 - GetType: {book2.GetType()}");
             Console.WriteLine();
             #endregion
+            #region Task 3
+            int pages = 464;
+            Console.WriteLine($"Task 3: {pages}");
+            Console.WriteLine();
+            #endregion
         }
     }
 }
