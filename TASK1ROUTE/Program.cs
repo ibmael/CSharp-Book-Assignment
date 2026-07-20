@@ -25,6 +25,23 @@ namespace TASK1ROUTE
             Console.WriteLine($"Task 3: {pages}");
             Console.WriteLine();
             #endregion
+            #region Task 4
+            try
+            {
+                int a = 10;
+                int b = 0;
+                int result = a / b;
+            }
+            catch (DivideByZeroException)
+            {
+                Console.WriteLine("Task 4: Cannot divide by zero");
+            }
+            finally
+            {
+                Console.WriteLine("Task 4: Done");
+            }
+            Console.WriteLine();
+            #endregion
         }
     }
 }
