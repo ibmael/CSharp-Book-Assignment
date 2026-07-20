@@ -96,6 +96,25 @@ namespace TASK1ROUTE
             Console.WriteLine($"Task 11 - Value: {year11.Value}");
             Console.WriteLine();
             #endregion
+            #region Task 12
+            string? reviewer = null;
+            Console.WriteLine($"Task 12: {reviewer == null}");
+            Console.WriteLine();
+            #endregion
+            #region Task 13
+            Book? book13 = null;
+            string? title = book13?.Title;
+            Console.WriteLine($"Task 13: {title}");
+            Console.WriteLine();
+            #endregion
+            #region Task 14
+            string? title14 = null;
+            string displayTitle = title14 ?? "Untitled";
+            Console.WriteLine($"Task 14 - ?? : {displayTitle}");
+            title14 ??= "Untitled";
+            Console.WriteLine($"Task 14 - ??= : {title14}");
+            Console.WriteLine();
+            #endregion
         }
     }
 }
