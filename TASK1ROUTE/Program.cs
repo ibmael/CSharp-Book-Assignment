@@ -73,6 +73,13 @@ namespace TASK1ROUTE
             }
             Console.WriteLine();
             #endregion
+            #region Task 9
+            int pages9 = 464;
+            string pagesString = pages9.ToString();
+            Console.WriteLine($"Task 9 - Value: {pagesString}");
+            Console.WriteLine($"Task 9 - Type: {pagesString.GetType()}");
+            Console.WriteLine();
+            #endregion
         }
     }
 }
